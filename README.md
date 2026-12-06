@@ -16,10 +16,10 @@
 [GameJam Hub](https://tuiella.github.io/gamejam-hub/)<br>
 인터넷 없이 방 코드로 모이는 게임잼 협업 앱
 
-[UI 용어집](https://tuiella.github.io/ui-glossary/)<br>
+[UI 용어집](https://tuiella.github.io/b3/ui/)<br>
 UI 컴포넌트의 이름과 원칙을 실제 화면 조각으로
 
-[픽셀 셰이딩 용어집](https://tuiella.github.io/pixel-glossary/)<br>
+[픽셀 셰이딩 용어집](https://tuiella.github.io/b3/pixel/)<br>
 픽셀아트와 렌더링 용어를 전후 비교 장면으로
 
 [시끄러운 포션공방](https://hanabigames.gitbook.io/hanabidevnote/potion-workshop)<br>
