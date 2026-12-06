@@ -28,9 +28,20 @@ UI 컴포넌트의 이름과 원칙을 실제 화면 조각으로
 [sound-editor](https://github.com/tuiella/sound-editor)<br>
 게임 소리를 이벤트 단위로 다루는 사운드 편집기
 
+[다듬노트](https://tuiella.github.io/dadumnote/)<br>
+논문 작성을 위한 Windows 연구 노트
+
+More on: [GitHub 저장소](https://github.com/tuiella?tab=repositories)
+
 </td><td valign="top" width="34%">
 
 ### 칼럼
+
+[AI슬롭, 딸깍제작의 기획오류](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/ai)
+
+[콘텐츠 단위에서 스토리와 규칙을 저울질하는 법](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/story-and-rules-in-content)
+
+[성장체감에 대하여](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/feeling-of-progression)
 
 [다이나믹 라이트의 원리와 적용](https://tuiella.github.io/b3/light2/)
 
@@ -42,40 +53,28 @@ UI 컴포넌트의 이름과 원칙을 실제 화면 조각으로
 
 [손맛의 이름](https://tuiella.github.io/b3/sonmat/)
 
-[성장체감에 대하여](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/feeling-of-progression)
-
-[콘텐츠 단위에서 스토리와 규칙을 저울질하는 법](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/story-and-rules-in-content)
-
 [설정은 언제 피로가 되고 언제 매력이 될까](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/worldbuilding-learning-cost)
 
-[AI슬롭, 딸깍제작의 기획오류](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/ai)
+More on: [B3 아티클 모음](https://tuiella.github.io/b3/) · [Hanabi_Reviews](https://hanabigames.gitbook.io/hanabigames-reviews)
 
 </td><td valign="top" width="33%">
 
 ### 게임 리뷰
 
+[Lost Ark: 로스트아크는 어렵다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/lost-ark)
+
 [오버워치, 함께 싸운다는 것의 설계](https://hanabigames.gitbook.io/hanabigames-reviews/fps/overwatch)
 
 [The Finals, 벽이 무너지면 수비자는 무엇을 지켜야 할까](https://hanabigames.gitbook.io/hanabigames-reviews/fps/the-finals)
 
-[프래그펑크, 고착화를 푸는 열쇠](https://hanabigames.gitbook.io/hanabigames-reviews/fps/fragpunk)
-
-[헬다이버즈 2, 위대한 임무를 가벼운 마음으로](https://hanabigames.gitbook.io/hanabigames-reviews/fps/hell-divers-2)
+[33 원정대, 적의 턴을 바꾸자 파티를 짜는 부담도 달라졌다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/clair-obscur-expedition-33)
 
 [베일드 엑스퍼트, 매 라운드의 싸움을 설계하는 재미](https://hanabigames.gitbook.io/hanabigames-reviews/fps/veiled-experts)
 
-[Lost Ark: 로스트아크는 어렵다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/lost-ark)
-
-[마비노기 모바일, 마비노기의 본질은 어디에 있는가](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/mabinogi-mobile)
-
-[33 원정대, 적의 턴을 바꾸자 파티를 짜는 부담도 달라졌다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/clair-obscur-expedition-33)
+[림월드, 탈출한 두 사람 뒤에 남은 이야기](https://hanabigames.gitbook.io/hanabigames-reviews/simulation/rim-world)
 
 [하토피아, 할 일을 찾다가 함께할 사람을 만났다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/heartopia)
 
-[림월드, 탈출한 두 사람 뒤에 남은 이야기](https://hanabigames.gitbook.io/hanabigames-reviews/simulation/rim-world)
-
-[TFT, 정답을 알아도 매번 다시 풀어야 하는 퍼즐](https://hanabigames.gitbook.io/hanabigames-reviews/simulation/tft-riot)
+More on: [Hanabi_Reviews](https://hanabigames.gitbook.io/hanabigames-reviews)
 
 </td></tr></table>
-
-그 밖의 작업: [Vbones](https://tuiella.github.io/Vbones/) · [OceanWorks](https://tuiella.github.io/OceanWorks/) · [pixel-palette](https://tuiella.github.io/pixel-palette/) · [다듬노트](https://tuiella.github.io/dadumnote/)
