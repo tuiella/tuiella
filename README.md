@@ -75,6 +75,8 @@ More on: [B3 아티클 모음](https://tuiella.github.io/b3/) · [Hanabi_Reviews
 
 [하토피아, 할 일을 찾다가 함께할 사람을 만났다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/heartopia)
 
+[마비노기 모바일, 마비노기의 본질은 어디에 있는가](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/mabinogi-mobile)
+
 More on: [Hanabi_Reviews](https://hanabigames.gitbook.io/hanabigames-reviews)
 
 </td></tr></table>
