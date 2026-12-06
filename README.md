@@ -13,11 +13,8 @@
 
 ### 프로젝트
 
-[Vbones](https://tuiella.github.io/Vbones/)<br>
-SD 캐릭터 파츠로 2D 리깅과 애니메이션을 미리 보는 도구
-
-[sound-editor](https://github.com/tuiella/sound-editor)<br>
-게임 소리를 이벤트 단위로 다루는 사운드 편집기
+[GameJam Hub](https://tuiella.github.io/gamejam-hub/)<br>
+인터넷 없이 방 코드로 모이는 게임잼 협업 앱
 
 [UI 용어집](https://tuiella.github.io/ui-glossary/)<br>
 UI 컴포넌트의 이름과 원칙을 실제 화면 조각으로
@@ -25,46 +22,27 @@ UI 컴포넌트의 이름과 원칙을 실제 화면 조각으로
 [픽셀 셰이딩 용어집](https://tuiella.github.io/pixel-glossary/)<br>
 픽셀아트와 렌더링 용어를 전후 비교 장면으로
 
-[GameJam Hub](https://tuiella.github.io/gamejam-hub/)<br>
-인터넷 없이 방 코드로 모이는 게임잼 협업 앱
+[시끄러운 포션공방](https://hanabigames.gitbook.io/hanabidevnote/potion-workshop)<br>
+처음 만난 두 사람이 말로만 포션을 처방하는 3분 협동 게임
 
-[OceanWorks](https://tuiella.github.io/OceanWorks/)<br>
-해양 산업 자동화 전략 게임 프로토타입
-
-[pixel-palette](https://tuiella.github.io/pixel-palette/)<br>
-도트 색상 정리와 격자 복원 편집기
+[sound-editor](https://github.com/tuiella/sound-editor)<br>
+게임 소리를 이벤트 단위로 다루는 사운드 편집기
 
 </td><td valign="top" width="34%">
 
-### 제작일지와 칼럼
+### 칼럼
 
-[GDD for Agent](https://hanabigames.gitbook.io/hanabidevnote/gdd-for-agent)<br>
-에이전트가 실행할 수 있는 기획서
+[다이나믹 라이트의 원리와 적용](https://tuiella.github.io/b3/light2/)
 
-[시끄러운 포션공방](https://hanabigames.gitbook.io/hanabidevnote/potion-workshop)<br>
-말로만 포션을 처방하는 3분 협동 게임
+[AI는 답하기 전에 무엇을 쓰는가](https://tuiella.github.io/b3/reasoning/)
 
-[오션웍스](https://hanabigames.gitbook.io/hanabidevnote/oceanworks)<br>
-수치와 그래프를 읽고 명령하는 웹 전략 게임
+[당신은 빛을 알아야 한다](https://tuiella.github.io/b3/light/)
 
-[게임잼허브](https://hanabigames.gitbook.io/hanabidevnote/gamejam-hub)<br>
-네 번의 게임잼에서 반복된 협업 마찰 줄이기
+[문제의 이름-도트](https://tuiella.github.io/b3/dot/)
 
-[뱅가드시프트](https://hanabigames.gitbook.io/hanabidevnote/revision-2026)<br>
-방치형 게임을 국내 출시용으로 전면 수정한 기록
+[손맛의 이름](https://tuiella.github.io/b3/sonmat/)
 
-[다이나믹 라이트의 원리와 적용](https://tuiella.github.io/b3/light2/)<br>
-B3 칼럼
-
-[AI는 답하기 전에 무엇을 쓰는가](https://tuiella.github.io/b3/reasoning/)<br>
-B3 칼럼
-
-</td><td valign="top" width="33%">
-
-### 분석 노트와 리뷰
-
-[성장체감에 대하여](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/feeling-of-progression)<br>
-성장체감은 비교로만 발생한다는 가설
+[성장체감에 대하여](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/feeling-of-progression)
 
 [콘텐츠 단위에서 스토리와 규칙을 저울질하는 법](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/story-and-rules-in-content)
 
@@ -72,13 +50,32 @@ B3 칼럼
 
 [AI슬롭, 딸깍제작의 기획오류](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/ai)
 
+</td><td valign="top" width="33%">
+
+### 게임 리뷰
+
 [오버워치, 함께 싸운다는 것의 설계](https://hanabigames.gitbook.io/hanabigames-reviews/fps/overwatch)
+
+[The Finals, 벽이 무너지면 수비자는 무엇을 지켜야 할까](https://hanabigames.gitbook.io/hanabigames-reviews/fps/the-finals)
 
 [프래그펑크, 고착화를 푸는 열쇠](https://hanabigames.gitbook.io/hanabigames-reviews/fps/fragpunk)
 
-[마비노기 모바일 다그다의 모험 제작용 기획서](https://hanabigames.gitbook.io/hanabigames-reviews/planning-docs/mabinogi-mobile-dagda)<br>
-역기획 기반 제작안
+[헬다이버즈 2, 위대한 임무를 가벼운 마음으로](https://hanabigames.gitbook.io/hanabigames-reviews/fps/hell-divers-2)
+
+[베일드 엑스퍼트, 매 라운드의 싸움을 설계하는 재미](https://hanabigames.gitbook.io/hanabigames-reviews/fps/veiled-experts)
+
+[Lost Ark: 로스트아크는 어렵다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/lost-ark)
+
+[마비노기 모바일, 마비노기의 본질은 어디에 있는가](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/mabinogi-mobile)
+
+[33 원정대, 적의 턴을 바꾸자 파티를 짜는 부담도 달라졌다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/clair-obscur-expedition-33)
+
+[하토피아, 할 일을 찾다가 함께할 사람을 만났다](https://hanabigames.gitbook.io/hanabigames-reviews/rpg/heartopia)
+
+[림월드, 탈출한 두 사람 뒤에 남은 이야기](https://hanabigames.gitbook.io/hanabigames-reviews/simulation/rim-world)
+
+[TFT, 정답을 알아도 매번 다시 풀어야 하는 퍼즐](https://hanabigames.gitbook.io/hanabigames-reviews/simulation/tft-riot)
 
 </td></tr></table>
 
-그 밖의 작업: [다듬노트](https://tuiella.github.io/dadumnote/) · [B3의 다른 칼럼](https://tuiella.github.io/b3/) · [리뷰 전체](https://hanabigames.gitbook.io/hanabigames-reviews)
+그 밖의 작업: [Vbones](https://tuiella.github.io/Vbones/) · [OceanWorks](https://tuiella.github.io/OceanWorks/) · [pixel-palette](https://tuiella.github.io/pixel-palette/) · [다듬노트](https://tuiella.github.io/dadumnote/)
