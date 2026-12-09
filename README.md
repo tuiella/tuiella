@@ -39,6 +39,8 @@ More on: [GitHub 저장소](https://github.com/tuiella?tab=repositories)
 
 ### 칼럼
 
+[당신이 알아야 할 게임계 인물](https://tuiella.github.io/b3/people/)
+
 [AI슬롭, 딸깍제작의 기획오류](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/ai)
 
 [콘텐츠 단위에서 스토리와 규칙을 저울질하는 법](https://hanabigames.gitbook.io/hanabigames-reviews/developer-note/story-and-rules-in-content)
